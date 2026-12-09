@@ -19,10 +19,13 @@ CREATE TABLE `TabelaAdvogadosAssociados` (
     PRIMARY KEY (`idAdvogadosAssociados`)
 ) ;
 
+ALTER TABLE TabelaAdvogadosAssociados
+ADD COLUMN SenhaAdvogadosAssociados VARCHAR(255) NOT NULL;
+
 CREATE TABLE `TabelaCliente` (
     `idCliente` INT NOT NULL AUTO_INCREMENT,
     `NomeCliente` VARCHAR(100) NOT NULL,
-    `SenhaCliente` Int Not Null,
+    `SenhaCliente` INT NOT NULL,
     `CPF_Cliente` VARCHAR(14) NOT NULL,
     `EnderecoClientes` VARCHAR(100) NOT NULL,
     `ContatoCliente` VARCHAR(50) NOT NULL,
@@ -58,3 +61,4 @@ CREATE TABLE `TabelaSiteJuridico` (
 );
 
 select * from `tabelacliente`;
+select * from `TabelaAdvogadosAssociados`;
